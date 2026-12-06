@@ -96,9 +96,15 @@ const Footer = () => {
                     <p className="footer-copy">
                         © {year} Michael Mwanza · Built in Harare
                     </p>
-                    <p className="footer-copy footer-copy-mono">
-                        Offline-first · Zimbabwe
-                    </p>
+                    <div className="footer-legal-links">
+                        <Link href="/privacy-policy" className="footer-link">
+                            Privacy Policy
+                        </Link>
+                        <span>·</span>
+                        <Link href="/terms-of-use" className="footer-link">
+                            Terms of Use
+                        </Link>
+                    </div>
                 </div>
             </div>
         </footer>
