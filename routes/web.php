@@ -21,6 +21,14 @@ use App\Http\Controllers\ProfileController;
 |--------------------------------------------------------------------------
 */
 
+Route::get('/privacy-policy', function () {
+    return Inertia::render('Legal/PrivacyPolicy');
+})->name('privacy.policy');
+
+Route::get('/terms-of-use', function () {
+    return Inertia::render('Legal/TermsOfUse');
+})->name('terms.of.use');
+
 Route::get('/', function () {
     return Inertia::render('Home', [
         'categories' => Category::has('skills')->with('skills.projects')->get(),
